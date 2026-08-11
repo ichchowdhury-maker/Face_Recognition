@@ -1,0 +1,8 @@
+history.csv
+history/
+known_faces/
+__pycache__/
+*.pyc
+find.jpg
+same.jpg
+rahim_test.jpg
